@@ -12,6 +12,8 @@ Only scan networks and devices you own or have permission to test.
 For safety, the tool refuses non-private targets unless --allow-public is given.
 """
 
+from __future__ import annotations
+
 import argparse
 import datetime
 import ipaddress

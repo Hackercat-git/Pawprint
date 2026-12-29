@@ -33,7 +33,7 @@ Want to see what a report looks like before running it?
 
 ## Installation
 
-**Requirements:** Python 3.8+, and `nmap` installed for live scans.
+**Requirements:** Python 3.10+, and `nmap` installed for live scans.
 
 ```bash
 git clone https://github.com/Hackercat-git/Pawprint.git
